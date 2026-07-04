@@ -1,0 +1,58 @@
+# ---- Python ----
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+.venv/
+venv/
+env/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+*.sqlite3
+*.db
+dev.db
+
+# ---- Node / frontend ----
+node_modules/
+apps/web/dist/
+apps/web/.vite/
+*.local
+.eslintcache
+
+# ---- Env & secrets ----
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+secrets/
+
+# ---- ML artifacts ----
+ml/artifacts/
+ml/mlruns/
+*.pkl
+*.pt
+*.onnx
+*.h5
+
+# ---- Editors / OS ----
+.idea/
+.vscode/
+!.vscode/extensions.json
+.DS_Store
+Thumbs.db
+
+# ---- Infra ----
+infra/terraform/.terraform/
+*.tfstate
+*.tfstate.*
+.terraform.lock.hcl
+
+# ---- Logs ----
+logs/
+*.log

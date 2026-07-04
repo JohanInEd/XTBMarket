@@ -1,0 +1,59 @@
+@import 'tailwindcss';
+
+/* ---------------------------------------------------------------------------
+   Design tokens — Bloomberg/TradingView-inspired dark terminal (PLAN.md §9).
+   Tailwind v4 reads these to generate utilities (bg-surface, text-muted, ...).
+--------------------------------------------------------------------------- */
+@theme {
+  --color-bg: #0a0e14;
+  --color-surface: #131722;
+  --color-surface-2: #1b2130;
+  --color-border: #2a2e39;
+  --color-text: #d1d4dc;
+  --color-muted: #787b86;
+
+  --color-primary: #2962ff;
+  --color-primary-hover: #1e4bd8;
+
+  /* Signal palette (Strong Buy → Strong Sell) */
+  --color-buy: #26a69a;
+  --color-buy-strong: #00c853;
+  --color-hold: #b0b3b8;
+  --color-wait: #f5a623;
+  --color-sell: #ef5350;
+  --color-sell-strong: #d50000;
+
+  --font-sans: 'Inter', ui-sans-serif, system-ui, -apple-system, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, 'SFMono-Regular', monospace;
+}
+
+@layer base {
+  html,
+  body,
+  #root {
+    height: 100%;
+  }
+
+  body {
+    margin: 0;
+    background-color: var(--color-bg);
+    color: var(--color-text);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+  }
+
+  /* Tabular figures for prices and metrics — the terminal feel. */
+  .tabular {
+    font-family: var(--font-mono);
+    font-variant-numeric: tabular-nums;
+  }
+
+  ::-webkit-scrollbar {
+    width: 10px;
+    height: 10px;
+  }
+  ::-webkit-scrollbar-thumb {
+    background: var(--color-border);
+    border-radius: 5px;
+  }
+}
